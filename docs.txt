@@ -1,0 +1,4 @@
+perms:
+goto : vlocater.goto
+find : vlocater.find
+follow : vlocater.follow

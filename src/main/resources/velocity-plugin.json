@@ -1,0 +1,9 @@
+{
+  "id": "vlocater",
+  "name": "VLocater",
+  "version": "1.0.0",
+  "main": "me.creator.vlocater.VLocaterPlugin",
+  "authors": ["Mine13zoom"],
+  "dependencies": []
+}
+
